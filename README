@@ -1,0 +1,6 @@
+Mental Health Sentiment Analyzer
+
+This project uses machine learning to detect sentiment from text.
+
+Run using:
+python main.py
